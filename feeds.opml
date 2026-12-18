@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+  <head>
+    <title>My RSS Feeds</title>
+    <ownerName>David</ownerName>
+    <dateCreated>Fri, 18 Dec 2026 12:59:30 GMT</dateCreated>
+    <dateModified>Fri, 18 Dec 2026 12:59:30 GMT</dateModified>
+  </head>
+  <body>
+    <outline text="AWS" title="AWS">
+      <outline type="rss"
+               text="AWS News Blog"
+               title="AWS News Blog"
+               xmlUrl="https://aws.amazon.com/blogs/aws/feed/"
+               htmlUrl="https://aws.amazon.com/blogs/aws/"/>
+      <outline type="rss"
+               text="AWS What's New"
+               title="AWS What's New (Recent Announcements)"
+               xmlUrl="https://aws.amazon.com/about-aws/whats-new/recent/feed/"
+               htmlUrl="https://aws.amazon.com/new/"/>
+      <outline type="rss"
+               text="AWS Developer Tools Blog"
+               title="AWS Developer Tools Blog"
+               xmlUrl="https://aws.amazon.com/blogs/developer/feed/"
+               htmlUrl="https://aws.amazon.com/blogs/developer/"/>
+      <outline type="rss"
+               text="Last Week in AWS"
+               title="Last Week in AWS"
+               xmlUrl="https://www.lastweekinaws.com/feed/"
+               htmlUrl="https://www.lastweekinaws.com/"/>
+    </outline>
+
+    <outline text="Programming Languages" title="Programming Languages">
+      <outline type="rss"
+               text="The Go Blog"
+               title="The Go Blog"
+               xmlUrl="https://go.dev/blog/feed.atom"
+               htmlUrl="https://go.dev/blog/"/>
+      <outline type="rss"
+               text="Python Insider"
+               title="Python Insider"
+               xmlUrl="https://blog.python.org/feeds/posts/default?alt=rss"
+               htmlUrl="https://blog.python.org/"/>
+    </outline>
+  </body>
+</opml>
